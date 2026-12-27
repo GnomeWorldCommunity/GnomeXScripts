@@ -1,0 +1,1112 @@
+GNOMEWORLDCOMMUNITY LICENSE
+Version 1.0
+Effective Date: 24 February 2026
+Copyright (c) 2025–2026 GnomeWorldCommunity. All Rights Reserved.
+Official Telegram Channel: https://t.me/Gnome_world_OFFICIAL
+Official Website: [TBA]
+
+TABLE OF CONTENTS
+
+Preamble
+
+Definitions
+
+Ownership and Protection
+
+Grant of License
+
+Permitted Use
+
+Prohibited Acts
+
+Publication and Distribution
+
+Trademark and Branding
+
+User Conduct
+
+Network and Platform Rules
+
+Termination
+
+Disclaimer of Warranty
+
+Limitation of Liability
+
+Indemnification
+
+Governing Law
+
+Dispute Resolution
+
+Amendments
+
+Severability
+
+Contact Information
+
+Appendix A: Examples of Prohibited Acts
+
+Appendix B: Glossary
+
+Final Provisions
+
+1. PREAMBLE
+This License (hereinafter referred to as the "Agreement") is a legal agreement between you (hereinafter referred to as "User", "You", or "Your") and GnomeWorldCommunity (hereinafter referred to as "GnomeWorldCommunity", "We", "Us", or "Our") governing the use of all software, source code, applications, designs, documentation, and related materials (hereinafter referred to as the "Software") provided by GnomeWorldCommunity.
+
+By accessing, downloading, installing, copying, or otherwise using the Software, You agree to be bound by the terms of this Agreement. If You do not agree to these terms, You must immediately cease all use of the Software and destroy all copies in Your possession.
+
+This Agreement is designed to protect the intellectual property rights of GnomeWorldCommunity, to prevent unauthorized copying and distribution, to prohibit impersonation, and to establish clear rules for the use of the Software and the GnomeWorldCommunity network.
+
+2. DEFINITIONS
+2.1. "Software" means any source code, object code, repositories, applications, mobile apps, web services, designs, logos, documentation, and related materials provided by GnomeWorldCommunity, including but not limited to code hosted on GitHub, GitLab, or any other platform.
+2.2. "User" means any individual or legal entity accessing or using the Software.
+2.3. "Private Use" means use of the Software by a single individual or legal entity exclusively for personal, non-commercial, non-public purposes, without any form of public disclosure.
+2.4. "Public Disclosure" means any act of publishing, distributing, uploading, sharing, or making the Software available to any third party, including but not limited to GitHub, GitLab, social media, forums, or any public repository.
+2.5. "Official Channels" means the official GnomeWorldCommunity website (TBA) and the official Telegram channel at https://t.me/Gnome_world_OFFICIAL.
+2.6. "Network" means the GnomeWorldCommunity social network, platform, services, and any related infrastructure.
+2.7. "Trademark" means the name "GnomeWorldCommunity", its logo, and any associated branding.
+2.8. "Derivative Work" means any work based on or derived from the Software, including modifications, adaptations, forks, and translations.
+2.9. "Commercial Use" means any use of the Software for financial gain, including selling, renting, leasing, or sublicensing.
+2.10. "Impersonation" means pretending to be an employee, representative, or official of GnomeWorldCommunity.
+
+3. OWNERSHIP AND PROTECTION
+3.1. This License protects the rights of GnomeWorldCommunity against theft, unauthorized distribution, impersonation, and misuse of its projects.
+3.2. All intellectual property rights, including source code, design, name, logo, and Trademark "GnomeWorldCommunity", remain the exclusive property of GnomeWorldCommunity.
+3.3. The name "GnomeWorldCommunity" has been in use since 24 February 2026 and constitutes a common-law trademark of GnomeWorldCommunity.
+3.4. Nothing in this Agreement shall be construed as transferring any ownership rights to the User.
+3.5. GnomeWorldCommunity reserves all rights not expressly granted in this Agreement.
+
+4. GRANT OF LICENSE
+4.1. Subject to the terms of this Agreement, GnomeWorldCommunity grants You a non-exclusive, non-transferable, revocable license to access and use the Software solely for its intended purpose.
+4.2. This License does not grant You any right to:
+
+Copy, reproduce, or distribute the Software publicly;
+
+Modify, adapt, or create Derivative Works for public use;
+
+Sell, rent, lease, or sublicense the Software;
+
+Use the Software for Commercial Use without written permission.
+4.3. Private Use Permitted: You may use parts of the code for private, non-commercial purposes without prior written permission, provided that:
+
+You do not publish, distribute, or disclose the code publicly;
+
+You do not claim authorship or ownership;
+
+You retain all copyright notices.
+4.4. Publication Requires Consent: Any publication, distribution, or public disclosure of the code or any part of it — including on GitHub, GitLab, or any public platform — requires explicit prior written permission from GnomeWorldCommunity.
+
+5. PERMITTED USE
+5.1. You may:
+
+Access and view the Software for personal, non-commercial purposes;
+
+Use parts of the code for private, non-commercial purposes;
+
+Study the Software for educational purposes;
+
+Provide feedback and suggestions to GnomeWorldCommunity.
+5.2. You must:
+
+Retain all copyright, trademark, and attribution notices;
+
+Comply with all applicable laws and regulations;
+
+Respect the rules of the Official Channels.
+
+6. PROHIBITED ACTS
+You explicitly agree NOT to:
+6.1. Copy or Reproduce for Public Use: Copy, reproduce, publish, or distribute the source code or any part of the Software without explicit written permission.
+6.2. Claim Ownership: Claim the code or any project as your own.
+6.3. Impersonate: Impersonate a GnomeWorldCommunity employee, representative, or official.
+6.4. Circumvent or Create Forks: Create third-party programs, patches, or workarounds designed to bypass the intended functionality of GnomeWorldCommunity products or the Network.
+6.5. Unauthorized Use: Use the GnomeWorldCommunity Network or products in ways that violate the rules established by the Official Channels.
+6.6. Commercial Exploitation: Sell, rent, lease, or sublicense access to the Software for commercial gain without authorization.
+6.7. Malicious Modification: Modify the Software to introduce malware, spyware, or any harmful code.
+6.8. Removal of Notices: Remove or alter any copyright, trademark, or attribution notices embedded in the Software.
+6.9. Data Scraping: Use automated tools (bots, scrapers) to harvest data from the Network without permission.
+6.10. Encouraging Violations: Assist, encourage, or enable any third party to perform any of the prohibited acts listed above.
+6.11. Unauthorized Access: Attempt to gain unauthorized access to the Network, servers, or databases.
+6.12. Reverse Engineering: Reverse engineer, decompile, or disassemble the Software, except as permitted by law.
+6.13. Distribution of Modified Versions: Distribute modified versions of the Software without explicit written permission.
+6.14. Use of Trademark: Use the Trademark "GnomeWorldCommunity" without written permission.
+6.15. Registration of Conflicting Names: Register domain names, social media handles, or trademarks that infringe on GnomeWorldCommunity branding.
+
+7. PUBLICATION AND DISTRIBUTION
+7.1. Any publication of the Software or its parts requires prior written permission from GnomeWorldCommunity.
+7.2. Requests for permission must be sent to the Official Telegram Channel.
+7.3. GnomeWorldCommunity reserves the right to deny any request without explanation.
+7.4. Unauthorized publication is a violation of this Agreement and may result in legal action.
+
+8. TRADEMARK AND BRANDING
+8.1. The name "GnomeWorldCommunity", its logo, and associated branding are protected under this Agreement.
+8.2. You may not use the name "GnomeWorldCommunity" or any confusingly similar name without prior written permission.
+8.3. You may not register domain names, social media handles, or trademarks that infringe on GnomeWorldCommunity branding.
+8.4. All use of the Trademark must be approved in writing by GnomeWorldCommunity.
+
+9. USER CONDUCT
+9.1. You agree to use the Software and Network in a respectful and lawful manner.
+9.2. You may not harass, threaten, or harm other users.
+9.3. You may not post illegal content.
+9.4. You may not spread misinformation.
+9.5. You may not violate the rules of the Official Channels.
+
+10. NETWORK AND PLATFORM RULES
+10.1. The Network is governed by the rules established by the Official Channels.
+10.2. You must comply with all rules and guidelines.
+10.3. Violation of rules may result in termination of access.
+10.4. GnomeWorldCommunity reserves the right to modify rules at any time.
+
+11. TERMINATION
+11.1. This License is effective from 24 February 2026 until terminated.
+11.2. Your rights under this License will terminate automatically without notice if you fail to comply with any term(s) of this Agreement.
+11.3. Upon termination, you must destroy all copies of the Software.
+11.4. Termination does not affect any rights or obligations accrued prior to termination.
+
+12. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. GNOMEWORLDCOMMUNITY SHALL NOT BE LIABLE FOR ANY CLAIMS, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+13. LIMITATION OF LIABILITY
+IN NO EVENT SHALL GNOMEWORLDCOMMUNITY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES.
+
+14. INDEMNIFICATION
+You agree to indemnify and hold harmless GnomeWorldCommunity from any claims, damages, or expenses arising from your violation of this Agreement.
+
+15. GOVERNING LAW
+This License shall be governed by the laws of the jurisdiction where GnomeWorldCommunity is registered.
+
+16. DISPUTE RESOLUTION
+Any disputes shall be resolved through negotiation or, if necessary, in the courts of the jurisdiction where GnomeWorldCommunity is registered.
+
+17. AMENDMENTS
+GnomeWorldCommunity reserves the right to amend this Agreement at any time. Continued use of the Software constitutes acceptance of the amended terms.
+
+18. SEVERABILITY
+If any provision of this Agreement is found to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+
+19. CONTACT INFORMATION
+For permissions or inquiries, contact the Official Telegram Channel: https://t.me/Gnome_world_OFFICIAL
+
+20. APPENDIX A: EXAMPLES OF PROHIBITED ACTS
+20.1. Copying code from GnomeWorldCommunity repositories and publishing it on your own GitHub without permission.
+20.2. Claiming that you are the author of GnomeWorldCommunity code.
+20.3. Pretending to be a GnomeWorldCommunity employee to gain access to private information.
+20.4. Creating a modified version of the Software and distributing it publicly.
+20.5. Using the GnomeWorldCommunity name for your own project without permission.
+20.6. Scraping user data from the Network.
+20.7. Selling access to the Software.
+20.8. Removing copyright notices from the code.
+20.9. Using bots to automate actions on the Network.
+20.10. Encouraging others to violate this Agreement.
+
+21. APPENDIX B: GLOSSARY
+Agreement: This License.
+Commercial Use: Use for financial gain.
+Derivative Work: Work based on the Software.
+Impersonation: Pretending to be affiliated with GnomeWorldCommunity.
+Network: The GnomeWorldCommunity platform.
+Private Use: Personal, non-commercial use.
+Public Disclosure: Making the Software available to third parties.
+Software: All materials provided by GnomeWorldCommunity.
+Trademark: The name and logo of GnomeWorldCommunity.
+User: Any person using the Software.
+
+22. FINAL PROVISIONS
+22.1. This Agreement constitutes the entire agreement between You and GnomeWorldCommunity.
+22.2. This Agreement supersedes all prior agreements and understandings.
+22.3. By using the Software, You acknowledge that You have read, understood, and agree to be bound by this Agreement.
+
+END OF LICENSE
+
+RUS:
+
+ЛИЦЕНЗИЯ GNOMEWORLDCOMMUNITY
+Версия 1.0
+Дата вступления в силу: 24 февраля 2026
+Copyright (c) 2025–2026 GnomeWorldCommunity. Все права защищены.
+Официальный Telegram-канал: https://t.me/Gnome_world_OFFICIAL
+Официальный сайт: [будет добавлен]
+
+СОДЕРЖАНИЕ
+
+Преамбула
+
+Определения
+
+Права собственности
+
+Предоставление лицензии
+
+Разрешённое использование
+
+Запрещённые действия
+
+Публикация и распространение
+
+Товарный знак и брендинг
+
+Поведение пользователя
+
+Правила сети и платформы
+
+Прекращение действия
+
+Отказ от гарантий
+
+Ограничение ответственности
+
+Возмещение убытков
+
+Применимое право
+
+Разрешение споров
+
+Изменения
+
+Делимость
+
+Контактная информация
+
+Приложение А: Примеры нарушений
+
+Приложение Б: Глоссарий
+
+Заключительные положения
+
+1. ПРЕАМБУЛА
+Настоящая Лицензия (далее — «Соглашение») является юридическим соглашением между вами (далее — «Пользователь», «Вы») и GnomeWorldCommunity (далее — «GnomeWorldCommunity», «Мы», «Нас») и регулирует использование всего программного обеспечения, исходного кода, приложений, дизайна, документации и связанных материалов (далее — «ПО»), предоставляемых GnomeWorldCommunity.
+
+Используя ПО, вы соглашаетесь с условиями настоящего Соглашения. Если вы не согласны, вы должны немедленно прекратить использование ПО и уничтожить все копии.
+
+Настоящее Соглашение создано для защиты прав интеллектуальной собственности GnomeWorldCommunity, предотвращения несанкционированного копирования и распространения, запрета выдачи себя за проект и установления чётких правил использования ПО и сети GnomeWorldCommunity.
+
+2. ОПРЕДЕЛЕНИЯ
+2.1. «ПО» — любой исходный код, объектный код, репозитории, приложения, мобильные приложения, веб-сервисы, дизайн, логотипы, документация и связанные материалы, предоставляемые GnomeWorldCommunity, включая код на GitHub, GitLab и других платформах.
+2.2. «Пользователь» — любое лицо, использующее ПО.
+2.3. «Частное использование» — использование ПО одним лицом исключительно в личных, некоммерческих, непубличных целях.
+2.4. «Публичное раскрытие» — публикация, распространение, загрузка или предоставление ПО третьим лицам, включая GitHub, GitLab, соцсети, форумы и любые публичные репозитории.
+2.5. «Официальные каналы» — официальный сайт GnomeWorldCommunity (будет добавлен) и официальный Telegram-канал https://t.me/Gnome_world_OFFICIAL.
+2.6. «Сеть» — социальная сеть GnomeWorldCommunity, платформа, сервисы и связанная инфраструктура.
+2.7. «Товарный знак» — название «GnomeWorldCommunity», его логотип и связанный брендинг.
+2.8. «Производное произведение» — любое произведение, основанное на ПО, включая модификации, адаптации, форки и переводы.
+2.9. «Коммерческое использование» — использование ПО для финансовой выгоды.
+2.10. «Выдача себя за другое лицо» — представление себя сотрудником или представителем GnomeWorldCommunity.
+
+3. ПРАВА СОБСТВЕННОСТИ
+3.1. Настоящая Лицензия защищает права GnomeWorldCommunity от кражи, несанкционированного распространения и выдачи себя за проект.
+3.2. Все права интеллектуальной собственности, включая исходный код, дизайн, название, логотип и товарный знак «GnomeWorldCommunity», остаются исключительной собственностью GnomeWorldCommunity.
+3.3. Название «GnomeWorldCommunity» используется с 24 февраля 2026 года и является товарным знаком GnomeWorldCommunity (common-law trademark).
+3.4. Ничто в настоящем Соглашении не передаёт Пользователю права собственности.
+3.5. GnomeWorldCommunity сохраняет все права, не предоставленные явно в настоящем Соглашении.
+
+4. ПРЕДОСТАВЛЕНИЕ ЛИЦЕНЗИИ
+4.1. GnomeWorldCommunity предоставляет вам неисключительную, непередаваемую, отзывную лицензию на доступ и использование ПО исключительно по назначению.
+4.2. Лицензия не даёт права:
+
+Копировать и распространять ПО публично;
+
+Модифицировать и создавать производные произведения для публичного использования;
+
+Продавать, сдавать в аренду или сублицензировать ПО;
+
+Использовать ПО в коммерческих целях без письменного разрешения.
+4.3. Частное использование разрешено: Вы можете использовать части кода в личных, некоммерческих целях без письменного разрешения при условии:
+
+Вы не публикуете и не распространяете код публично;
+
+Вы не заявляете авторство;
+
+Вы сохраняете все уведомления об авторских правах.
+4.4. Публикация требует согласия: Любая публикация или публичное раскрытие кода или его части требует явного предварительного письменного разрешения GnomeWorldCommunity.
+
+5. РАЗРЕШЁННОЕ ИСПОЛЬЗОВАНИЕ
+5.1. Вы можете:
+
+Просматривать ПО в личных, некоммерческих целях;
+
+Использовать части кода в личных, некоммерческих целях;
+
+Изучать ПО в образовательных целях;
+
+Предоставлять обратную связь.
+5.2. Вы обязаны:
+
+Сохранять все уведомления об авторских правах;
+
+Соблюдать законы;
+
+Уважать правила Официальных каналов.
+
+6. ЗАПРЕЩЁННЫЕ ДЕЙСТВИЯ
+Вы соглашаетесь НЕ:
+6.1. Копировать для публичного использования: Копировать, воспроизводить, публиковать или распространять исходный код без письменного разрешения.
+6.2. Выдавать за своё: Выдавать код или проект за свой.
+6.3. Выдавать себя за сотрудника: Выдавать себя за сотрудника или представителя GnomeWorldCommunity.
+6.4. Создавать обходы: Создавать сторонние программы или обходы функционала GnomeWorldCommunity.
+6.5. Использовать не по правилам: Использовать сеть в продуктах не по правилам официальных каналов.
+6.6. Коммерческая эксплуатация: Продавать, сдавать в аренду или сублицензировать ПО.
+6.7. Вредоносные модификации: Внедрять вредоносный код.
+6.8. Удаление уведомлений: Удалять уведомления об авторских правах.
+6.9. Сбор данных: Использовать ботов и скраперы без разрешения.
+6.10. Помощь нарушителям: Помогать третьим лицам совершать вышеуказанные действия.
+6.11. Несанкционированный доступ: Пытаться получить доступ к сети, серверам или базам данных.
+6.12. Обратная разработка: Декомпилировать или дизассемблировать ПО, кроме случаев, разрешённых законом.
+6.13. Распространение модификаций: Распространять модифицированные версии ПО без разрешения.
+6.14. Использование товарного знака: Использовать товарный знак «GnomeWorldCommunity» без разрешения.
+6.15. Регистрация конфликтующих названий: Регистрировать домены, аккаунты или товарные знаки, нарушающие брендинг GnomeWorldCommunity.
+
+7. ПУБЛИКАЦИЯ И РАСПРОСТРАНЕНИЕ
+7.1. Любая публикация ПО или его частей требует предварительного письменного разрешения GnomeWorldCommunity.
+7.2. Запросы на разрешение направляются в Официальный Telegram-канал.
+7.3. GnomeWorldCommunity оставляет за собой право отказать без объяснения причин.
+7.4. Несанкционированная публикация является нарушением настоящего Соглашения и может повлечь юридическую ответственность.
+
+8. ТОВАРНЫЙ ЗНАК И БРЕНДИНГ
+8.1. Название «GnomeWorldCommunity», логотип и брендинг защищены настоящим Соглашением.
+8.2. Запрещено использовать название «GnomeWorldCommunity» или схожие названия без письменного разрешения.
+8.3. Запрещено регистрировать домены, аккаунты или товарные знаки, нарушающие брендинг GnomeWorldCommunity.
+8.4. Любое использование товарного знака должно быть одобрено в письменной форме.
+
+9. ПОВЕДЕНИЕ ПОЛЬЗОВАТЕЛЯ
+9.1. Вы соглашаетесь использовать ПО и сеть уважительно и законно.
+9.2. Запрещено harassить, угрожать или вредить другим пользователям.
+9.3. Запрещено публиковать незаконный контент.
+9.4. Запрещено распространять дезинформацию.
+9.5. Запрещено нарушать правила Официальных каналов.
+
+10. ПРАВИЛА СЕТИ И ПЛАТФОРМЫ
+10.1. Сеть управляется правилами Официальных каналов.
+10.2. Вы обязаны соблюдать все правила и рекомендации.
+10.3. Нарушение правил может привести к прекращению доступа.
+10.4. GnomeWorldCommunity оставляет за собой право изменять правила в любое время.
+
+11. ПРЕКРАЩЕНИЕ ДЕЙСТВИЯ
+11.1. Лицензия действует с 24 февраля 2026 до прекращения.
+11.2. Ваши права прекращаются автоматически при нарушении условий.
+11.3. При прекращении вы обязаны уничтожить все копии ПО.
+11.4. Прекращение не влияет на права и обязанности, возникшие до него.
+
+12. ОТКАЗ ОТ ГАРАНТИЙ
+ПО ПРЕДОСТАВЛЯЕТСЯ «КАК ЕСТЬ», БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ. GNOMEWORLDCOMMUNITY НЕ НЕСЁТ ОТВЕТСТВЕННОСТИ ЗА ЛЮБЫЕ ПРЕТЕНЗИИ И УБЫТКИ.
+
+13. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ
+GNOMEWORLDCOMMUNITY НЕ НЕСЁТ ОТВЕТСТВЕННОСТИ ЗА КОСВЕННЫЕ, СЛУЧАЙНЫЕ ИЛИ ШТРАФНЫЕ УБЫТКИ.
+
+14. ВОЗМЕЩЕНИЕ УБЫТКОВ
+Вы соглашаетесь возместить GnomeWorldCommunity любые убытки, возникшие из-за нарушения настоящего Соглашения.
+
+15. ПРИМЕНИМОЕ ПРАВО
+Соглашение регулируется законодательством юрисдикции регистрации GnomeWorldCommunity.
+
+16. РАЗРЕШЕНИЕ СПОРОВ
+Споры разрешаются путём переговоров или в суде по месту регистрации GnomeWorldCommunity.
+
+17. ИЗМЕНЕНИЯ
+GnomeWorldCommunity оставляет за собой право изменять Соглашение. Продолжение использования означает согласие с изменениями.
+
+18. ДЕЛИМОСТЬ
+Если какое-либо положение признано недействительным, остальные положения сохраняют силу.
+
+19. КОНТАКТНАЯ ИНФОРМАЦИЯ
+Telegram: https://t.me/Gnome_world_OFFICIAL
+
+20. ПРИЛОЖЕНИЕ А: ПРИМЕРЫ НАРУШЕНИЙ
+20.1. Копирование кода и публикация на своём GitHub без разрешения.
+20.2. Заявление об авторстве кода GnomeWorldCommunity.
+20.3. Выдача себя за сотрудника для доступа к информации.
+20.4. Создание и публикация модифицированной версии.
+20.5. Использование названия GnomeWorldCommunity для своего проекта.
+20.6. Скрапинг данных пользователей.
+20.7. Продажа доступа к ПО.
+20.8. Удаление уведомлений об авторских правах.
+20.9. Использование ботов для автоматизации.
+20.10. Побуждение других к нарушению.
+
+21. ПРИЛОЖЕНИЕ Б: ГЛОССАРИЙ
+Соглашение: Настоящая Лицензия.
+Коммерческое использование: Использование для финансовой выгоды.
+Производное произведение: Произведение на основе ПО.
+Выдача себя за другое лицо: Представление себя связанным с GnomeWorldCommunity.
+Сеть: Платформа GnomeWorldCommunity.
+Частное использование: Личное, некоммерческое использование.
+Публичное раскрытие: Предоставление ПО третьим лицам.
+ПО: Все материалы GnomeWorldCommunity.
+Товарный знак: Название и логотип GnomeWorldCommunity.
+Пользователь: Любое лицо, использующее ПО.
+
+22. ЗАКЛЮЧИТЕЛЬНЫЕ ПОЛОЖЕНИЯ
+22.1. Настоящее Соглашение является полным соглашением между вами и GnomeWorldCommunity.
+22.2. Соглашение заменяет все предыдущие договорённости.
+22.3. Используя ПО, вы подтверждаете, что прочитали, поняли и согласны с условиями.
+
+КОНЕЦ ЛИЦЕНЗИИ
+
+Chinese:
+
+GNOMEWORLDCOMMUNITY 许可证
+版本 1.0
+生效日期：2026年2月24日
+版权所有 (c) 2025–2026 GnomeWorldCommunity。保留所有权利。
+官方 Telegram 频道：https://t.me/Gnome_world_OFFICIAL
+官方网站：[待定]
+
+目录
+
+前言
+
+定义
+
+所有权与保护
+
+许可证授予
+
+允许的使用
+
+禁止行为
+
+发布与分发
+
+商标与品牌
+
+用户行为
+
+网络与平台规则
+
+终止
+
+免责声明
+
+责任限制
+
+赔偿
+
+适用法律
+
+争议解决
+
+修订
+
+可分割性
+
+联系信息
+
+附录 A：禁止行为示例
+
+附录 B：术语表
+
+最终条款
+
+1. 前言
+本许可证（以下简称“协议”）是您（以下简称“用户”、“您”或“您的”）与 GnomeWorldCommunity（以下简称“GnomeWorldCommunity”、“我们”、“我们的”）之间的法律协议，用于规范对 GnomeWorldCommunity 提供的所有软件、源代码、应用程序、设计、文档及相关材料（以下简称“软件”）的使用。
+
+通过访问、下载、安装、复制或以其他方式使用本软件，您同意受本协议条款的约束。如果您不同意这些条款，您必须立即停止对软件的所有使用，并销毁您持有的所有副本。
+
+本协议旨在保护 GnomeWorldCommunity 的知识产权，防止未经授权的复制和分发，禁止冒充行为，并为软件及 GnomeWorldCommunity 网络的使用制定明确规则。
+
+2. 定义
+2.1. “软件”指 GnomeWorldCommunity 提供的任何源代码、目标代码、仓库、应用程序、移动应用、网络服务、设计、徽标、文档及相关材料，包括但不限于托管在 GitHub、GitLab 或任何其他平台上的代码。
+2.2. “用户”指任何访问或使用本软件的个人或法律实体。
+2.3. “私人使用”指单个个人或法律实体仅为个人、非商业、非公开目的使用本软件，且不以任何形式公开披露。
+2.4. “公开披露”指任何发布、分发、上传、分享或使本软件可被任何第三方获取的行为，包括但不限于 GitHub、GitLab、社交媒体、论坛或任何公共仓库。
+2.5. “官方渠道”指 GnomeWorldCommunity 官方网站（待定）以及官方 Telegram 频道 https://t.me/Gnome_world_OFFICIAL。
+2.6. “网络”指 GnomeWorldCommunity 社交网络、平台、服务及任何相关基础设施。
+2.7. “商标”指“GnomeWorldCommunity”名称、其徽标及任何相关品牌标识。
+2.8. “衍生作品”指基于本软件或由本软件衍生的任何作品，包括修改、改编、分叉和翻译。
+2.9. “商业使用”指为财务收益而对本软件进行的任何使用，包括出售、出租、租赁或再许可。
+2.10. “冒充”指假装是 GnomeWorldCommunity 的员工、代表或官方人员。
+
+3. 所有权与保护
+3.1. 本许可证保护 GnomeWorldCommunity 的权利，防止其项目遭盗窃、未经授权的分发、冒充和滥用。
+3.2. 所有知识产权，包括源代码、设计、名称、徽标和商标“GnomeWorldCommunity”，均为 GnomeWorldCommunity 的专有财产。
+3.3. 名称“GnomeWorldCommunity”自 2026年2月24日 起使用，并构成 GnomeWorldCommunity 的普通法商标。
+3.4. 本协议中的任何内容均不得解释为向用户转让任何所有权。
+3.5. GnomeWorldCommunity 保留本协议未明确授予的所有权利。
+
+4. 许可证授予
+4.1. 在遵守本协议条款的前提下，GnomeWorldCommunity 授予您非排他性、不可转让、可撤销的许可证，仅可为预期目的访问和使用本软件。
+4.2. 本许可证不授予您以下权利：
+
+公开复制、再现或分发本软件；
+
+为公开使用而修改、改编或创建衍生作品；
+
+出售、出租、租赁或再许可本软件；
+
+未经书面许可将本软件用于商业使用。
+4.3. 允许私人使用：您可以为私人、非商业目的使用部分代码，无需事先书面许可，但须满足：
+
+您不公开发布、分发或披露该代码；
+
+您不声称作者身份或所有权；
+
+您保留所有版权声明。
+4.4. 发布需经同意：对代码或其任何部分的任何发布、分发或公开披露——包括在 GitHub、GitLab 或任何公共平台上——均需事先获得 GnomeWorldCommunity 的明确书面许可。
+
+5. 允许的使用
+5.1. 您可以：
+
+为个人、非商业目的访问和查看本软件；
+
+为私人、非商业目的使用部分代码；
+
+为教育目的研究本软件；
+
+向 GnomeWorldCommunity 提供反馈和建议。
+5.2. 您必须：
+
+保留所有版权、商标和署名声明；
+
+遵守所有适用法律法规；
+
+遵守官方渠道的规则。
+
+6. 禁止行为
+您明确同意不得：
+6.1. 为公开使用而复制或再现：未经明确书面许可，复制、再现、发布或分发源代码或本软件的任何部分。
+6.2. 声称所有权：声称代码或任何项目属于您自己。
+6.3. 冒充：冒充 GnomeWorldCommunity 的员工、代表或官方人员。
+6.4. 规避或创建分叉：创建旨在绕过 GnomeWorldCommunity 产品或网络预期功能的第三方程序、补丁或变通方案。
+6.5. 未经授权使用：以违反官方渠道所制定规则的方式使用 GnomeWorldCommunity 网络或产品。
+6.6. 商业利用：未经授权为商业收益出售、出租、租赁或再许可对本软件的访问。
+6.7. 恶意修改：修改本软件以引入恶意软件、间谍软件或任何有害代码。
+6.8. 移除声明：移除或更改本软件中嵌入的任何版权、商标或署名声明。
+6.9. 数据抓取：未经许可使用自动化工具（机器人、爬虫）从网络中收集数据。
+6.10. 鼓励违规：协助、鼓励或使任何第三方能够实施上述任何禁止行为。
+6.11. 未经授权访问：试图未经授权访问网络、服务器或数据库。
+6.12. 反向工程：对本软件进行反向工程、反编译或反汇编，法律允许的情况除外。
+6.13. 分发修改版本：未经明确书面许可分发本软件的修改版本。
+6.14. 使用商标：未经书面许可使用商标“GnomeWorldCommunity”。
+6.15. 注册冲突名称：注册侵犯 GnomeWorldCommunity 品牌权益的域名、社交媒体账号或商标。
+
+7. 发布与分发
+7.1. 对本软件或其部分的任何发布均需事先获得 GnomeWorldCommunity 的书面许可。
+7.2. 许可请求必须发送至官方 Telegram 频道。
+7.3. GnomeWorldCommunity 保留无需解释即可拒绝任何请求的权利。
+7.4. 未经授权的发布违反本协议，可能导致法律诉讼。
+
+8. 商标与品牌
+8.1. 名称“GnomeWorldCommunity”、其徽标及相关品牌标识受本协议保护。
+8.2. 未经事先书面许可，您不得使用名称“GnomeWorldCommunity”或任何易混淆的相似名称。
+8.3. 您不得注册侵犯 GnomeWorldCommunity 品牌权益的域名、社交媒体账号或商标。
+8.4. 对商标的所有使用均须经 GnomeWorldCommunity 书面批准。
+
+9. 用户行为
+9.1. 您同意以尊重和合法的方式使用本软件和网络。
+9.2. 您不得骚扰、威胁或伤害其他用户。
+9.3. 您不得发布非法内容。
+9.4. 您不得传播虚假信息。
+9.5. 您不得违反官方渠道的规则。
+
+10. 网络与平台规则
+10.1. 网络受官方渠道所制定规则的约束。
+10.2. 您必须遵守所有规则和指南。
+10.3. 违反规则可能导致访问权限被终止。
+10.4. GnomeWorldCommunity 保留随时修改规则的权利。
+
+11. 终止
+11.1. 本许可证自 2026年2月24日 起生效，直至终止。
+11.2. 如果您未能遵守本协议的任何条款，您在本许可证下的权利将自动终止，无需通知。
+11.3. 终止后，您必须销毁本软件的所有副本。
+11.4. 终止不影响终止前已产生的任何权利或义务。
+
+12. 免责声明
+本软件按“原样”提供，不附带任何形式的保证。GNOMEWORLDCOMMUNITY 不对因使用本软件而产生的任何索赔、损害或其他责任承担责任。
+
+13. 责任限制
+在任何情况下，GNOMEWORLDCOMMUNITY 均不对任何间接、附带、特殊、后果性或惩罚性损害承担责任。
+
+14. 赔偿
+您同意就因您违反本协议而产生的任何索赔、损害或费用，赔偿并使 GnomeWorldCommunity 免受损害。
+
+15. 适用法律
+本许可证受 GnomeWorldCommunity 注册地司法管辖区的法律管辖。
+
+16. 争议解决
+任何争议应通过协商解决，必要时提交 GnomeWorldCommunity 注册地司法管辖区的法院解决。
+
+17. 修订
+GnomeWorldCommunity 保留随时修订本协议的权利。继续使用本软件即构成对修订后条款的接受。
+
+18. 可分割性
+如果本协议的任何条款被认定为无效或不可执行，其余条款仍应完全有效。
+
+19. 联系信息
+如需许可或咨询，请联系官方 Telegram 频道：https://t.me/Gnome_world_OFFICIAL
+
+20. 附录 A：禁止行为示例
+20.1. 未经许可从 GnomeWorldCommunity 仓库复制代码并发布到您自己的 GitHub。
+20.2. 声称您是 GnomeWorldCommunity 代码的作者。
+20.3. 假装是 GnomeWorldCommunity 员工以获取私人信息。
+20.4. 创建本软件的修改版本并公开发布。
+20.5. 未经许可将 GnomeWorldCommunity 名称用于您自己的项目。
+20.6. 从网络中抓取用户数据。
+20.7. 出售对本软件的访问权。
+20.8. 从代码中移除版权声明。
+20.9. 使用机器人在网络上自动执行操作。
+20.10. 鼓励他人违反本协议。
+
+21. 附录 B：术语表
+协议：本许可证。
+商业使用：为财务收益而使用。
+衍生作品：基于本软件的作品。
+冒充：假装与 GnomeWorldCommunity 有关联。
+网络：GnomeWorldCommunity 平台。
+私人使用：个人、非商业使用。
+公开披露：使本软件可被第三方获取。
+软件：GnomeWorldCommunity 提供的所有材料。
+商标：GnomeWorldCommunity 的名称和徽标。
+用户：任何使用本软件的人。
+
+22. 最终条款
+22.1. 本协议构成您与 GnomeWorldCommunity 之间的完整协议。
+22.2. 本协议取代所有先前协议和谅解。
+22.3. 使用本软件即表示您确认已阅读、理解并同意受本协议约束。
+
+许可证结束
+
+Deutsch (German):
+
+GNOMEWORLDCOMMUNITY LIZENZ
+Version 1.0
+Datum des Inkrafttretens: 24. Februar 2026
+Copyright (c) 2025–2026 GnomeWorldCommunity. Alle Rechte vorbehalten.
+Offizieller Telegram-Kanal: https://t.me/Gnome_world_OFFICIAL
+Offizielle Website: [TBA]
+
+INHALTSVERZEICHNIS
+
+Präambel
+
+Definitionen
+
+Eigentum und Schutz
+
+Lizenzgewährung
+
+Zulässige Nutzung
+
+Verbotene Handlungen
+
+Veröffentlichung und Verbreitung
+
+Marke und Branding
+
+Nutzerverhalten
+
+Netzwerk- und Plattformregeln
+
+Beendigung
+
+Gewährleistungsausschluss
+
+Haftungsbeschränkung
+
+Freistellung
+
+Anwendbares Recht
+
+Streitbeilegung
+
+Änderungen
+
+Salvatorische Klausel
+
+Kontaktinformationen
+
+Anhang A: Beispiele für verbotene Handlungen
+
+Anhang B: Glossar
+
+Schlussbestimmungen
+
+1. PRÄAMBEL
+Diese Lizenz (nachfolgend „Vereinbarung“ genannt) ist eine rechtliche Vereinbarung zwischen Ihnen (nachfolgend „Nutzer“, „Sie“ oder „Ihr“ genannt) und GnomeWorldCommunity (nachfolgend „GnomeWorldCommunity“, „Wir“, „Uns“ oder „Unser“ genannt) und regelt die Nutzung aller Software, Quellcodes, Anwendungen, Designs, Dokumentationen und zugehörigen Materialien (nachfolgend „Software“ genannt), die von GnomeWorldCommunity bereitgestellt werden.
+
+Durch den Zugriff auf, das Herunterladen, Installieren, Kopieren oder anderweitige Nutzen der Software erklären Sie sich mit den Bedingungen dieser Vereinbarung einverstanden. Wenn Sie diesen Bedingungen nicht zustimmen, müssen Sie unverzüglich jegliche Nutzung der Software einstellen und alle Kopien in Ihrem Besitz vernichten.
+
+Diese Vereinbarung soll die Rechte des geistigen Eigentums von GnomeWorldCommunity schützen, unbefugtes Kopieren und Verbreiten verhindern, Identitätsmissbrauch verbieten und klare Regeln für die Nutzung der Software und des GnomeWorldCommunity-Netzwerks festlegen.
+
+2. DEFINITIONEN
+2.1. „Software“ bezeichnet jeden Quellcode, Objektcode, Repositories, Anwendungen, Mobile Apps, Webdienste, Designs, Logos, Dokumentationen und zugehörige Materialien, die von GnomeWorldCommunity bereitgestellt werden, einschließlich, aber nicht beschränkt auf Code, der auf GitHub, GitLab oder einer anderen Plattform gehostet wird.
+2.2. „Nutzer“ bezeichnet jede natürliche oder juristische Person, die auf die Software zugreift oder sie nutzt.
+2.3. „Private Nutzung“ bezeichnet die Nutzung der Software durch eine einzelne natürliche oder juristische Person ausschließlich für persönliche, nicht kommerzielle, nicht öffentliche Zwecke, ohne jegliche Form der öffentlichen Offenlegung.
+2.4. „Öffentliche Offenlegung“ bezeichnet jede Handlung des Veröffentlichens, Verbreitens, Hochladens, Teilens oder Verfügbarmachens der Software für Dritte, einschließlich, aber nicht beschränkt auf GitHub, GitLab, soziale Medien, Foren oder jedes öffentliche Repository.
+2.5. „Offizielle Kanäle“ bezeichnet die offizielle Website von GnomeWorldCommunity (TBA) und den offiziellen Telegram-Kanal unter https://t.me/Gnome_world_OFFICIAL.
+2.6. „Netzwerk“ bezeichnet das soziale Netzwerk, die Plattform, die Dienste und jede zugehörige Infrastruktur von GnomeWorldCommunity.
+2.7. „Marke“ bezeichnet den Namen „GnomeWorldCommunity“, sein Logo und jedes zugehörige Branding.
+2.8. „Abgeleitetes Werk“ bezeichnet jedes Werk, das auf der Software basiert oder von ihr abgeleitet ist, einschließlich Modifikationen, Anpassungen, Forks und Übersetzungen.
+2.9. „Kommerzielle Nutzung“ bezeichnet jede Nutzung der Software zum finanziellen Vorteil, einschließlich Verkauf, Vermietung, Verpachtung oder Unterlizenzierung.
+2.10. „Identitätsmissbrauch“ bezeichnet das Vortäuschen, ein Mitarbeiter, Vertreter oder Offizieller von GnomeWorldCommunity zu sein.
+
+3. EIGENTUM UND SCHUTZ
+3.1. Diese Lizenz schützt die Rechte von GnomeWorldCommunity gegen Diebstahl, unbefugte Verbreitung, Identitätsmissbrauch und Missbrauch seiner Projekte.
+3.2. Alle Rechte des geistigen Eigentums, einschließlich Quellcode, Design, Name, Logo und Marke „GnomeWorldCommunity“, bleiben ausschließliches Eigentum von GnomeWorldCommunity.
+3.3. Der Name „GnomeWorldCommunity“ wird seit dem 24. Februar 2026 verwendet und stellt eine Common-Law-Marke von GnomeWorldCommunity dar.
+3.4. Nichts in dieser Vereinbarung ist so auszulegen, dass Eigentumsrechte auf den Nutzer übertragen werden.
+3.5. GnomeWorldCommunity behält sich alle Rechte vor, die nicht ausdrücklich in dieser Vereinbarung gewährt werden.
+
+4. LIZENZGEWÄHRUNG
+4.1. Vorbehaltlich der Bedingungen dieser Vereinbarung gewährt Ihnen GnomeWorldCommunity eine nicht ausschließliche, nicht übertragbare, widerrufliche Lizenz zum Zugriff auf und zur Nutzung der Software ausschließlich für ihren beabsichtigten Zweck.
+4.2. Diese Lizenz gewährt Ihnen kein Recht:
+
+die Software öffentlich zu kopieren, zu vervielfältigen oder zu verbreiten;
+
+die Software zu modifizieren, anzupassen oder abgeleitete Werke für die öffentliche Nutzung zu erstellen;
+
+die Software zu verkaufen, zu vermieten, zu verpachten oder zu unterlizenzieren;
+
+die Software ohne schriftliche Genehmigung kommerziell zu nutzen.
+4.3. Private Nutzung erlaubt: Sie dürfen Teile des Codes für private, nicht kommerzielle Zwecke ohne vorherige schriftliche Genehmigung nutzen, vorausgesetzt:
+
+Sie veröffentlichen, verbreiten oder offenbaren den Code nicht öffentlich;
+
+Sie beanspruchen keine Urheberschaft oder Eigentümerschaft;
+
+Sie behalten alle Urheberrechtshinweise bei.
+4.4. Veröffentlichung erfordert Zustimmung: Jede Veröffentlichung, Verbreitung oder öffentliche Offenlegung des Codes oder eines Teils davon – einschließlich auf GitHub, GitLab oder einer öffentlichen Plattform – erfordert die ausdrückliche vorherige schriftliche Genehmigung von GnomeWorldCommunity.
+
+5. ZULÄSSIGE NUTZUNG
+5.1. Sie dürfen:
+
+auf die Software für persönliche, nicht kommerzielle Zwecke zugreifen und sie ansehen;
+
+Teile des Codes für private, nicht kommerzielle Zwecke nutzen;
+
+die Software für Bildungszwecke studieren;
+
+GnomeWorldCommunity Feedback und Anregungen geben.
+5.2. Sie müssen:
+
+alle Urheberrechts-, Marken- und Namensnennungshinweise beibehalten;
+
+alle geltenden Gesetze und Vorschriften einhalten;
+
+die Regeln der Offiziellen Kanäle respektieren.
+
+6. VERBOTENE HANDLUNGEN
+Sie erklären sich ausdrücklich damit einverstanden, NICHT:
+6.1. für die öffentliche Nutzung zu kopieren oder zu vervielfältigen: den Quellcode oder einen Teil der Software ohne ausdrückliche schriftliche Genehmigung kopieren, vervielfältigen, veröffentlichen oder verbreiten.
+6.2. Eigentum zu beanspruchen: den Code oder ein Projekt als Ihr eigenes zu beanspruchen.
+6.3. sich auszugeben: sich als Mitarbeiter, Vertreter oder Offizieller von GnomeWorldCommunity auszugeben.
+6.4. zu umgehen oder Forks zu erstellen: Drittanbieterprogramme, Patches oder Workarounds zu erstellen, die darauf abzielen, die beabsichtigte Funktionalität von GnomeWorldCommunity-Produkten oder des Netzwerks zu umgehen.
+6.5. unbefugt zu nutzen: das GnomeWorldCommunity-Netzwerk oder Produkte auf eine Weise zu nutzen, die gegen die von den Offiziellen Kanälen festgelegten Regeln verstößt.
+6.6. kommerziell zu verwerten: den Zugriff auf die Software ohne Genehmigung zum kommerziellen Vorteil zu verkaufen, zu vermieten, zu verpachten oder zu unterlizenzieren.
+6.7. bösartig zu modifizieren: die Software zu modifizieren, um Malware, Spyware oder schädlichen Code einzuführen.
+6.8. Hinweise zu entfernen: Urheberrechts-, Marken- oder Namensnennungshinweise, die in die Software eingebettet sind, zu entfernen oder zu ändern.
+6.9. Daten zu scrapen: automatisierte Tools (Bots, Scraper) ohne Genehmigung zu verwenden, um Daten aus dem Netzwerk zu sammeln.
+6.10. zu Verstößen zu ermutigen: Dritte dabei zu unterstützen, zu ermutigen oder zu befähigen, eine der oben genannten verbotenen Handlungen auszuführen.
+6.11. unbefugten Zugriff zu erlangen: zu versuchen, unbefugten Zugriff auf das Netzwerk, Server oder Datenbanken zu erlangen.
+6.12. Reverse Engineering zu betreiben: die Software zurückzuentwickeln, zu dekompilieren oder zu disassemblieren, außer soweit gesetzlich zulässig.
+6.13. modifizierte Versionen zu verbreiten: modifizierte Versionen der Software ohne ausdrückliche schriftliche Genehmigung zu verbreiten.
+6.14. die Marke zu verwenden: die Marke „GnomeWorldCommunity“ ohne schriftliche Genehmigung zu verwenden.
+6.15. kollidierende Namen zu registrieren: Domainnamen, Social-Media-Handles oder Marken zu registrieren, die das Branding von GnomeWorldCommunity verletzen.
+
+7. VERÖFFENTLICHUNG UND VERBREITUNG
+7.1. Jede Veröffentlichung der Software oder ihrer Teile erfordert die vorherige schriftliche Genehmigung von GnomeWorldCommunity.
+7.2. Anträge auf Genehmigung müssen an den Offiziellen Telegram-Kanal gesendet werden.
+7.3. GnomeWorldCommunity behält sich das Recht vor, jeden Antrag ohne Erklärung abzulehnen.
+7.4. Unbefugte Veröffentlichung ist ein Verstoß gegen diese Vereinbarung und kann rechtliche Schritte nach sich ziehen.
+
+8. MARKE UND BRANDING
+8.1. Der Name „GnomeWorldCommunity“, sein Logo und zugehöriges Branding sind durch diese Vereinbarung geschützt.
+8.2. Sie dürfen den Namen „GnomeWorldCommunity“ oder einen verwirrend ähnlichen Namen ohne vorherige schriftliche Genehmigung nicht verwenden.
+8.3. Sie dürfen keine Domainnamen, Social-Media-Handles oder Marken registrieren, die das Branding von GnomeWorldCommunity verletzen.
+8.4. Jede Verwendung der Marke muss schriftlich von GnomeWorldCommunity genehmigt werden.
+
+9. NUTZERVERHALTEN
+9.1. Sie erklären sich damit einverstanden, die Software und das Netzwerk respektvoll und rechtmäßig zu nutzen.
+9.2. Sie dürfen andere Nutzer nicht belästigen, bedrohen oder schädigen.
+9.3. Sie dürfen keine illegalen Inhalte veröffentlichen.
+9.4. Sie dürfen keine Fehlinformationen verbreiten.
+9.5. Sie dürfen die Regeln der Offiziellen Kanäle nicht verletzen.
+
+10. NETZWERK- UND PLATTFORMREGELN
+10.1. Das Netzwerk unterliegt den von den Offiziellen Kanälen festgelegten Regeln.
+10.2. Sie müssen alle Regeln und Richtlinien einhalten.
+10.3. Ein Verstoß gegen die Regeln kann zur Beendigung des Zugangs führen.
+10.4. GnomeWorldCommunity behält sich das Recht vor, die Regeln jederzeit zu ändern.
+
+11. BEENDIGUNG
+11.1. Diese Lizenz gilt ab dem 24. Februar 2026 bis zur Beendigung.
+11.2. Ihre Rechte aus dieser Lizenz erlöschen automatisch ohne Mitteilung, wenn Sie gegen eine Bedingung dieser Vereinbarung verstoßen.
+11.3. Bei Beendigung müssen Sie alle Kopien der Software vernichten.
+11.4. Die Beendigung berührt keine Rechte oder Pflichten, die vor der Beendigung entstanden sind.
+
+12. GEWÄHRLEISTUNGSAUSSCHLUSS
+DIE SOFTWARE WIRD „WIE BESEHEN“ BEREITGESTELLT, OHNE JEGLICHE GEWÄHRLEISTUNG. GNOMEWORLDCOMMUNITY HAFTET NICHT FÜR ANSPRÜCHE, SCHÄDEN ODER SONSTIGE HAFTUNG, DIE AUS DER NUTZUNG DER SOFTWARE ENTSTEHEN.
+
+13. HAFTUNGSBESCHRÄNKUNG
+IN KEINEM FALL HAFTET GNOMEWORLDCOMMUNITY FÜR INDIREKTE, ZUFÄLLIGE, BESONDERE, FOLGE- ODER STRAFERSATZSCHÄDEN.
+
+14. FREISTELLUNG
+Sie erklären sich damit einverstanden, GnomeWorldCommunity von allen Ansprüchen, Schäden oder Kosten freizustellen, die aus Ihrem Verstoß gegen diese Vereinbarung entstehen.
+
+15. ANWENDBARES RECHT
+Diese Lizenz unterliegt den Gesetzen der Gerichtsbarkeit, in der GnomeWorldCommunity registriert ist.
+
+16. STREITBEILEGUNG
+Alle Streitigkeiten werden durch Verhandlung oder, falls erforderlich, vor den Gerichten der Gerichtsbarkeit, in der GnomeWorldCommunity registriert ist, beigelegt.
+
+17. ÄNDERUNGEN
+GnomeWorldCommunity behält sich das Recht vor, diese Vereinbarung jederzeit zu ändern. Die fortgesetzte Nutzung der Software gilt als Annahme der geänderten Bedingungen.
+
+18. SALVATORISCHE KLAUSEL
+Sollte eine Bestimmung dieser Vereinbarung ungültig oder nicht durchsetzbar sein, bleiben die übrigen Bestimmungen in vollem Umfang in Kraft.
+
+19. KONTAKTINFORMATIONEN
+Für Genehmigungen oder Anfragen kontaktieren Sie den Offiziellen Telegram-Kanal: https://t.me/Gnome_world_OFFICIAL
+
+20. ANHANG A: BEISPIELE FÜR VERBOTENE HANDLUNGEN
+20.1. Code aus GnomeWorldCommunity-Repositories kopieren und ohne Genehmigung auf Ihrem eigenen GitHub veröffentlichen.
+20.2. Behaupten, Sie seien der Autor des GnomeWorldCommunity-Codes.
+20.3. Sich als GnomeWorldCommunity-Mitarbeiter ausgeben, um Zugang zu privaten Informationen zu erhalten.
+20.4. Eine modifizierte Version der Software erstellen und öffentlich verbreiten.
+20.5. Den Namen GnomeWorldCommunity ohne Genehmigung für Ihr eigenes Projekt verwenden.
+20.6. Nutzerdaten aus dem Netzwerk scrapen.
+20.7. Zugriff auf die Software verkaufen.
+20.8. Urheberrechtshinweise aus dem Code entfernen.
+20.9. Bots verwenden, um Aktionen im Netzwerk zu automatisieren.
+20.10. Andere ermutigen, gegen diese Vereinbarung zu verstoßen.
+
+21. ANHANG B: GLOSSAR
+Vereinbarung: Diese Lizenz.
+Kommerzielle Nutzung: Nutzung zum finanziellen Vorteil.
+Abgeleitetes Werk: Werk, das auf der Software basiert.
+Identitätsmissbrauch: Vortäuschen einer Verbindung zu GnomeWorldCommunity.
+Netzwerk: Die GnomeWorldCommunity-Plattform.
+Private Nutzung: Persönliche, nicht kommerzielle Nutzung.
+Öffentliche Offenlegung: Die Software Dritten verfügbar machen.
+Software: Alle von GnomeWorldCommunity bereitgestellten Materialien.
+Marke: Der Name und das Logo von GnomeWorldCommunity.
+Nutzer: Jede Person, die die Software nutzt.
+
+22. SCHLUSSBESTIMMUNGEN
+22.1. Diese Vereinbarung stellt die gesamte Vereinbarung zwischen Ihnen und GnomeWorldCommunity dar.
+22.2. Diese Vereinbarung ersetzt alle vorherigen Vereinbarungen und Absprachen.
+22.3. Durch die Nutzung der Software bestätigen Sie, dass Sie diese Vereinbarung gelesen, verstanden haben und sich an sie gebunden fühlen.
+
+ENDE DER LIZENZ
+
+Japanese:
+
+GNOMEWORLDCOMMUNITY ライセンス
+バージョン 1.0
+発効日：2026年2月24日
+Copyright (c) 2025–2026 GnomeWorldCommunity. All Rights Reserved.
+公式 Telegram チャンネル：https://t.me/Gnome_world_OFFICIAL
+公式ウェブサイト：[TBA]
+
+目次
+
+前文
+
+定義
+
+所有権と保護
+
+ライセンスの付与
+
+許可される使用
+
+禁止行為
+
+公開と配布
+
+商標とブランディング
+
+ユーザーの行動
+
+ネットワークとプラットフォームの規則
+
+終了
+
+保証の否認
+
+責任の制限
+
+補償
+
+準拠法
+
+紛争解決
+
+修正
+
+分離可能性
+
+連絡先情報
+
+付録 A：禁止行為の例
+
+付録 B：用語集
+
+最終条項
+
+1. 前文
+本ライセンス（以下「本契約」といいます）は、あなた（以下「ユーザー」、「あなた」といいます）と GnomeWorldCommunity（以下「GnomeWorldCommunity」、「当社」、「私たち」といいます）との間の法的契約であり、GnomeWorldCommunity が提供するすべてのソフトウェア、ソースコード、アプリケーション、デザイン、ドキュメントおよび関連資料（以下「本ソフトウェア」といいます）の使用を規定するものです。
+
+本ソフトウェアにアクセス、ダウンロード、インストール、コピー、またはその他の方法で使用することにより、あなたは本契約の条項に拘束されることに同意したものとみなされます。これらの条項に同意しない場合は、直ちに本ソフトウェアのすべての使用を中止し、あなたが保有するすべてのコピーを破棄しなければなりません。
+
+本契約は、GnomeWorldCommunity の知的財産権を保護し、無断複製および配布を防止し、なりすましを禁止し、本ソフトウェアおよび GnomeWorldCommunity ネットワークの使用に関する明確な規則を定めるために設計されています。
+
+2. 定義
+2.1. 「本ソフトウェア」とは、GnomeWorldCommunity が提供するあらゆるソースコード、オブジェクトコード、リポジトリ、アプリケーション、モバイルアプリ、Web サービス、デザイン、ロゴ、ドキュメントおよび関連資料を意味し、GitHub、GitLab、その他のプラットフォームでホストされるコードを含みますが、これらに限定されません。
+2.2. 「ユーザー」とは、本ソフトウェアにアクセスし、または使用するあらゆる個人または法人を意味します。
+2.3. 「私的使用」とは、単一の個人または法人が、個人的、非商業的、非公開の目的のみのために本ソフトウェアを使用し、いかなる形式の公開開示も行わないことを意味します。
+2.4. 「公開開示」とは、本ソフトウェアを第三者に公開、配布、アップロード、共有、または利用可能にする行為を意味し、GitHub、GitLab、ソーシャルメディア、フォーラム、またはあらゆる公開リポジトリを含みますが、これらに限定されません。
+2.5. 「公式チャンネル」とは、GnomeWorldCommunity の公式ウェブサイト（TBA）および公式 Telegram チャンネル https://t.me/Gnome_world_OFFICIAL を意味します。
+2.6. 「ネットワーク」とは、GnomeWorldCommunity のソーシャルネットワーク、プラットフォーム、サービス、および関連するインフラストラクチャを意味します。
+2.7. 「商標」とは、「GnomeWorldCommunity」という名称、そのロゴ、および関連するブランディングを意味します。
+2.8. 「派生著作物」とは、本ソフトウェアに基づく、または本ソフトウェアから派生したあらゆる著作物を意味し、修正、改変、フォーク、翻訳を含みます。
+2.9. 「商業利用」とは、金銭的利益のために本ソフトウェアを使用することを意味し、販売、賃貸、リース、再許諾を含みます。
+2.10. 「なりすまし」とは、GnomeWorldCommunity の従業員、代表者、または公式関係者であると装うことを意味します。
+
+3. 所有権と保護
+3.1. 本ライセンスは、GnomeWorldCommunity のプロジェクトに対する盗用、無断配布、なりすまし、および濫用から GnomeWorldCommunity の権利を保護します。
+3.2. ソースコード、デザイン、名称、ロゴ、商標「GnomeWorldCommunity」を含むすべての知的財産権は、GnomeWorldCommunity の独占的財産であり続けます。
+3.3. 名称「GnomeWorldCommunity」は 2026年2月24日 から使用されており、GnomeWorldCommunity のコモンロー商標を構成します。
+3.4. 本契約のいかなる条項も、ユーザーに所有権を譲渡するものと解釈されてはなりません。
+3.5. GnomeWorldCommunity は、本契約で明示的に付与されていないすべての権利を留保します。
+
+4. ライセンスの付与
+4.1. 本契約の条項に従い、GnomeWorldCommunity はあなたに対し、非独占的、譲渡不能、撤回可能なライセンスを付与し、その意図された目的のためにのみ本ソフトウェアにアクセスし使用することを許可します。
+4.2. 本ライセンスはあなたに以下の権利を付与しません：
+
+本ソフトウェアを公にコピー、複製、配布すること；
+
+公的使用のために本ソフトウェアを修正、改変、または派生著作物を作成すること；
+
+本ソフトウェアを販売、賃貸、リース、または再許諾すること；
+
+書面による許可なく本ソフトウェアを商業利用すること。
+4.3. 私的使用の許可：あなたは、以下の条件を満たす限り、事前の書面による許可なく、私的、非商業的目的のためにコードの一部を使用することができます：
+
+コードを公に公開、配布、または開示しないこと；
+
+著作者または所有者であると主張しないこと；
+
+すべての著作権表示を保持すること。
+4.4. 公開には同意が必要：コードまたはその一部の公開、配布、または公開開示（GitHub、GitLab、またはあらゆる公開プラットフォーム上でのものを含む）には、GnomeWorldCommunity からの明示的な事前の書面による許可が必要です。
+
+5. 許可される使用
+5.1. あなたは以下を行うことができます：
+
+個人的、非商業的目的のために本ソフトウェアにアクセスし閲覧すること；
+
+私的、非商業的目的のためにコードの一部を使用すること；
+
+教育目的のために本ソフトウェアを研究すること；
+
+GnomeWorldCommunity にフィードバックと提案を提供すること。
+5.2. あなたは以下を行わなければなりません：
+
+すべての著作権、商標、および帰属表示を保持すること；
+
+すべての適用法および規制を遵守すること；
+
+公式チャンネルの規則を尊重すること。
+
+6. 禁止行為
+あなたは、以下を行わないことに明示的に同意します：
+6.1. 公的使用のためのコピーまたは複製：明示的な書面による許可なく、ソースコードまたは本ソフトウェアの一部をコピー、複製、公開、または配布すること。
+6.2. 所有権の主張：コードまたはプロジェクトを自分のものと主張すること。
+6.3. なりすまし：GnomeWorldCommunity の従業員、代表者、または公式関係者になりすますこと。
+6.4. 回避またはフォークの作成：GnomeWorldCommunity 製品またはネットワークの意図された機能を回避するために設計された第三者プログラム、パッチ、または回避策を作成すること。
+6.5. 無断使用：公式チャンネルが定める規則に違反する方法で GnomeWorldCommunity ネットワークまたは製品を使用すること。
+6.6. 商業的搾取：許可なく商業的利益のために本ソフトウェアへのアクセスを販売、賃貸、リース、または再許諾すること。
+6.7. 悪意のある修正：マルウェア、スパイウェア、または有害なコードを導入するために本ソフトウェアを修正すること。
+6.8. 表示の削除：本ソフトウェアに埋め込まれた著作権、商標、または帰属表示を削除または改変すること。
+6.9. データスクレイピング：許可なく自動化ツール（ボット、スクレイパー）を使用してネットワークからデータを収集すること。
+6.10. 違反の奨励：第三者による上記の禁止行為の実行を支援、奨励、または可能にすること。
+6.11. 無断アクセス：ネットワーク、サーバー、またはデータベースへの無断アクセスを試みること。
+6.12. リバースエンジニアリング：法律で認められている場合を除き、本ソフトウェアをリバースエンジニアリング、逆コンパイル、または逆アセンブルすること。
+6.13. 修正版の配布：明示的な書面による許可なく本ソフトウェアの修正版を配布すること。
+6.14. 商標の使用：書面による許可なく商標「GnomeWorldCommunity」を使用すること。
+6.15. 競合する名称の登録：GnomeWorldCommunity のブランディングを侵害するドメイン名、ソーシャルメディアハンドル、または商標を登録すること。
+
+7. 公開と配布
+7.1. 本ソフトウェアまたはその一部の公開には、GnomeWorldCommunity からの事前の書面による許可が必要です。
+7.2. 許可の申請は公式 Telegram チャンネルに送信する必要があります。
+7.3. GnomeWorldCommunity は、説明なしに申請を拒否する権利を留保します。
+7.4. 無断公開は本契約の違反であり、法的措置につながる可能性があります。
+
+8. 商標とブランディング
+8.1. 名称「GnomeWorldCommunity」、そのロゴ、および関連するブランディングは本契約により保護されます。
+8.2. 事前の書面による許可なく、名称「GnomeWorldCommunity」または混同を招く類似名称を使用してはなりません。
+8.3. GnomeWorldCommunity のブランディングを侵害するドメイン名、ソーシャルメディアハンドル、または商標を登録してはなりません。
+8.4. 商標のすべての使用は、GnomeWorldCommunity による書面による承認を受けなければなりません。
+
+9. ユーザーの行動
+9.1. あなたは、本ソフトウェアおよびネットワークを尊重し、合法的に使用することに同意します。
+9.2. 他のユーザーを嫌がらせ、脅迫、または害してはなりません。
+9.3. 違法なコンテンツを投稿してはなりません。
+9.4. 誤情報を広めてはなりません。
+9.5. 公式チャンネルの規則に違反してはなりません。
+
+10. ネットワークとプラットフォームの規則
+10.1. ネットワークは公式チャンネルが定める規則に従います。
+10.2. あなたはすべての規則とガイドラインを遵守しなければなりません。
+10.3. 規則違反はアクセス権の終了につながる可能性があります。
+10.4. GnomeWorldCommunity は、いつでも規則を変更する権利を留保します。
+
+11. 終了
+11.1. 本ライセンスは 2026年2月24日 から終了まで有効です。
+11.2. 本契約のいずれかの条項に違反した場合、通知なしに本ライセンスに基づくあなたの権利は自動的に終了します。
+11.3. 終了時に、あなたは本ソフトウェアのすべてのコピーを破棄しなければなりません。
+11.4. 終了は、終了前に生じた権利または義務に影響を与えません。
+
+12. 保証の否認
+本ソフトウェアは「現状のまま」提供され、いかなる種類の保証も伴いません。GNOMEWORLDCOMMUNITY は、本ソフトウェアの使用から生じるいかなる請求、損害、またはその他の責任についても責任を負いません。
+
+13. 責任の制限
+いかなる場合においても、GNOMEWORLDCOMMUNITY は、間接的、偶発的、特別、結果的、または懲罰的損害について責任を負いません。
+
+14. 補償
+あなたは、本契約の違反から生じるいかなる請求、損害、または費用についても、GnomeWorldCommunity を補償し、損害を与えないことに同意します。
+
+15. 準拠法
+本ライセンスは、GnomeWorldCommunity が登録されている法域の法律に準拠します。
+
+16. 紛争解決
+あらゆる紛争は、交渉により、または必要に応じて GnomeWorldCommunity が登録されている法域の裁判所において解決されるものとします。
+
+17. 修正
+GnomeWorldCommunity は、いつでも本契約を修正する権利を留保します。本ソフトウェアの継続使用は、修正された条項の受諾を構成します。
+
+18. 分離可能性
+本契約のいずれかの条項が無効または執行不能と判断された場合でも、残りの条項は完全に有効であり続けます。
+
+19. 連絡先情報
+許可またはお問い合わせについては、公式 Telegram チャンネル https://t.me/Gnome_world_OFFICIAL までご連絡ください。
+
+20. 付録 A：禁止行為の例
+20.1. GnomeWorldCommunity のリポジトリからコードをコピーし、許可なく自分の GitHub に公開すること。
+20.2. GnomeWorldCommunity のコードの著者であると主張すること。
+20.3. 個人情報にアクセスするために GnomeWorldCommunity の従業員になりすますこと。
+20.4. 本ソフトウェアの修正版を作成し、公開配布すること。
+20.5. 許可なく GnomeWorldCommunity の名称を自分のプロジェクトに使用すること。
+20.6. ネットワークからユーザーデータをスクレイピングすること。
+20.7. 本ソフトウェアへのアクセスを販売すること。
+20.8. コードから著作権表示を削除すること。
+20.9. ボットを使用してネットワーク上の操作を自動化すること。
+20.10. 他者に本契約への違反を促すこと。
+
+21. 付録 B：用語集
+契約：本ライセンス。
+商業利用：金銭的利益のための使用。
+派生著作物：本ソフトウェアに基づく著作物。
+なりすまし：GnomeWorldCommunity と関係があると装うこと。
+ネットワーク：GnomeWorldCommunity プラットフォーム。
+私的使用：個人的、非商業的使用。
+公開開示：本ソフトウェアを第三者に利用可能にすること。
+ソフトウェア：GnomeWorldCommunity が提供するすべての資料。
+商標：GnomeWorldCommunity の名称とロゴ。
+ユーザー：本ソフトウェアを使用するあらゆる人物。
+
+22. 最終条項
+22.1. 本契約は、あなたと GnomeWorldCommunity との間の完全な契約を構成します。
+22.2. 本契約は、すべての先行する契約および了解事項に取って代わります。
+22.3. 本ソフトウェアを使用することにより、あなたは本契約を読み、理解し、拘束されることに同意したことを確認します。
+
+ライセンス終了
