@@ -1,4 +1,4 @@
-﻿--[[
+--[[
     GnomeRivalsC v5.0 — rewrite (Part 1/3: core)
     Xeno Executor | Key: GnomeR582GWC-dd5
     Hotkeys: RightShift menu | RightCtrl ESP | RMB/Q aim | V mark | B clear | N noclip
